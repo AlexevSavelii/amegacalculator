@@ -1,0 +1,22 @@
+[project]
+name = "engineering-calculator"
+version = "1.0.0"
+description = "A safe command-line engineering calculator written in Python."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Your Name" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0"
+]
+
+[project.scripts]
+engcalc = "engineering_calculator.cli:run_cli"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
